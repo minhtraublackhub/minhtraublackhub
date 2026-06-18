@@ -1,5 +1,8 @@
-# Script của tôi
+# Script Lua của tôi
 
-```python
-print("Hello World")
+```lua
+while true do
+    print("Hello World")
+    wait(1)
+end
 ```
