@@ -1,4 +1,8 @@
-## Hi there 👋
+# Script của tôi
+
+```lua
+print("Hello World")
+```## Hi there 👋
 
 <!--
 **minhtraublackhub/minhtraublackhub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
